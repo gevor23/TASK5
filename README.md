@@ -1,1 +1,2 @@
-I have a university_db, where there are many tables that are related to each other, such as departments, teachers, students, courses, registrations. Many-to-many and one-to-many relationships are used.
+A university database project featuring several interconnected tables such as departments, teachers, students, courses, and registrations. 
+The database implements many-to-many and one-to-many relationships.
