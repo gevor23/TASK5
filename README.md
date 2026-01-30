@@ -1,1 +1,1 @@
-I have a university_db function where there are many tables that are related to each other, such as departments, teachers, students, courses, registrations. Many-to-many and one-to-many relationships are used.
+I have a university_db, where there are many tables that are related to each other, such as departments, teachers, students, courses, registrations. Many-to-many and one-to-many relationships are used.
